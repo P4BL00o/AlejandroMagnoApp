@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="es.studium.alejandromagnoapp.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+    <fragment
+        android:id="@+id/nav_Conquistas"
+        android:name="es.studium.alejandromagnoapp.ui.Conquistas.ConquistasFragment"
+        android:label="@string/menu_Conquistas"
+        tools:layout="@layout/fragment_conquistas" />
+
+
+    <fragment
+        android:id="@+id/nav_Origenes"
+        android:name="es.studium.alejandromagnoapp.ui.Origenes.OrigenesFragment"
+        android:label="@string/menu_Origenes"
+        tools:layout="@layout/fragment_origenes" />
+
+    <fragment
+        android:id="@+id/nav_Pais"
+        android:name="es.studium.alejandromagnoapp.ui.Pais.PaisFragment"
+        android:label="@string/menu_Pais"
+        tools:layout="@layout/fragment_pais" />
+
+    <fragment
+        android:id="@+id/nav_Legado"
+        android:name="es.studium.alejandromagnoapp.ui.Legado.LegadoFragment"
+        android:label="@string/menu_legado"
+        tools:layout="@layout/fragment_legado" />
+
+    </navigation>

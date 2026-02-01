@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">AlejandroMagnoApp</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_Origenes">Orígenes</string>
+    <string name="menu_Pais">País</string>
+    <string name="menu_Conquistas">Conquistas</string>
+    <string name="menu_legado">Legado</string>
+
+    <string name="alta">alta</string>
+    <string name="baja">baja</string>
+    <string name="modificacion">modificacion</string>
+
+
+</resources>
